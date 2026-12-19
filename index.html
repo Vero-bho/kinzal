@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Кинозал</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+    <section>
+        <video id="video" playsinline></video>
+        <p>
+            <button id="play">▶ Смотреть</button>
+            <button id="pause">Пауза</button>
+            <button id="allow" hidden>Включить видео</button>
+            <span id="time">0:00 / 0:00</span>
+        </p>
+        <input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Перемотка">
+        <p><label>Файл: <input id="file" type="file" accept="video/*"></label></p>
+        <form id="video-form">
+            <input id="url" type="url" placeholder="Ссылка на видео .mp4" required aria-label="Ссылка на видео">
+            <button>Открыть</button>
+        </form>
+        <p id="status">Подключение…</p>
+    </section>
+    <section>
+        <h3>Чат</h3>
+        <form id="name-form">
+            <input id="username" placeholder="Ваше имя" maxlength="30" required autocomplete="off" aria-label="Ваше имя">
+            <button>Применить</button>
+        </form>
+        <p id="name"></p>
+        <p id="clients"></p>
+        <div id="chat" aria-live="polite"></div>
+        <form id="chat-form">
+            <input id="message" placeholder="Сообщение" maxlength="500" required aria-label="Сообщение">
+            <button>Отправить</button>
+        </form>
+    </section>
+</main>
+</body>
+</html>

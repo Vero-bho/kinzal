@@ -1,0 +1,31 @@
+/* Фотография и бордовая палитра. Без библиотек и сложных эффектов. */
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    padding: 40px 20px;
+    font-family: Arial, sans-serif;
+    color: #fff0ed;
+    background: linear-gradient(#19060899, #190608cc), url('background.jpeg') center / cover fixed;
+    min-height: 100vh;
+}
+main { display: flex; gap: 20px; max-width: 1100px; margin: auto; }
+section { background: #290c10ed; border: 1px solid #754047; border-radius: 10px; padding: 18px; min-width: 0; }
+section:first-child { flex: 2; }
+section:last-child { flex: 1; }
+video { width: 100%; aspect-ratio: 16 / 9; background: #080304; border-radius: 5px; }
+button { background: #9c2937; color: white; border: 1px solid #b74b57; border-radius: 5px; padding: 9px 12px; cursor: pointer; }
+button:hover { background: #b13747; }
+button:disabled { opacity: .5; cursor: default; }
+input { padding: 9px; border: 1px solid #754047; border-radius: 5px; background: #19090c; color: #fff0ed; min-width: 0; }
+input::placeholder { color: #b9969b; }
+input[type=file] { max-width: 100%; }
+form { display: flex; gap: 6px; }
+form input { flex: 1; width: 100%; }
+#seek { width: 100%; padding: 0; accent-color: #d95d6b; }
+#chat { height: 300px; overflow-y: auto; background: #19090c; border: 1px solid #754047; border-radius: 5px; padding: 12px; margin-bottom: 12px; }
+.chat-message { margin-bottom: 12px; overflow-wrap: anywhere; line-height: 1.5; }
+.chat-message strong { color: #ee9ca5; margin-right: 6px; }
+h3 { margin-top: 0; }
+#clients, #status, #time { font-size: 12px; color: #d4a7ad; }
+[hidden] { display: none !important; }
+@media (max-width: 700px) { main { flex-direction: column; } body { padding: 15px; } }
